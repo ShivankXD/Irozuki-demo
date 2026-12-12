@@ -1,0 +1,3 @@
+# Manga PDFs (originals and colorized outputs) are kept locally only; GitHub's file size limit is 100 MB.
+01_Original_Manga_PDF/*.pdf
+02_Colorized_Output_PDF/*.pdf
