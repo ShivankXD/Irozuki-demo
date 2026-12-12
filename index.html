@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Irozuke demo: videos</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin:0; background:#0d1117; color:#e6edf3; font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif; }
+  main { max-width:1000px; margin:0 auto; padding:32px 20px 80px; }
+  h1 { margin:0 0 6px; font-size:32px; }
+  a { color:#58a6ff; }
+  .sub { color:#9da7b3; margin:0 0 20px; }
+  nav.idx { position:sticky; top:0; background:#0d1117; padding:10px 0; border-bottom:1px solid #30363d; margin-bottom:8px; z-index:5; }
+  nav.idx a { display:inline-block; margin:0 6px 0 0; padding:2px 9px; border:1px solid #30363d; border-radius:6px; text-decoration:none; font-variant-numeric:tabular-nums; }
+  nav.idx a:hover { background:#161b22; }
+  h2.part { margin:44px 0 0; font-size:22px; border-bottom:1px solid #30363d; padding-bottom:6px; }
+  section { margin:26px 0 0; scroll-margin-top:60px; }
+  h3 { margin:0 0 4px; font-size:19px; }
+  .num { display:inline-block; min-width:2ch; color:#9da7b3; }
+  .dur { color:#9da7b3; font-weight:400; font-size:14px; margin-left:6px; }
+  section p { margin:0 0 10px; color:#c9d1d9; }
+  video { width:100%; background:#000; border:1px solid #30363d; border-radius:8px; display:block; }
+  footer { margin-top:60px; color:#9da7b3; font-size:14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Irozuke demo</h1>
+  <p class="sub">Manga colorization web app: 11 screen recordings, in watching order. Back to the <a href="https://github.com/ShivankXD/Irozuki-demo">repo and write-up</a>.</p>
+  <nav class="idx"><a href="#v01">01</a> <a href="#v02">02</a> <a href="#v03">03</a> <a href="#v04">04</a> <a href="#v05">05</a> <a href="#v06">06</a> <a href="#v07">07</a> <a href="#v08">08</a> <a href="#v09">09</a> <a href="#v10">10</a> <a href="#v11">11</a></nav>
+  <h2 class="part">Part 1: Setup</h2>
+<section id="v01">
+  <h3><span class="num">01</span> Setup and servers <span class="dur">1:35</span></h3>
+  <p>Checking the project is in sync with GitHub, the folder layout, the Python environment, a CUDA check on the GPU, then starting the FastAPI backend (port 8000) and the frontend server (port 5500), and a health check.</p>
+  <video controls preload="none" playsinline poster="thumbnails/01_Setup_and_Servers_Terminal.jpg" src="videos/01_Setup_and_Servers_Terminal.mp4"></video>
+</section>
+<h2 class="part">Part 2: The website</h2>
+<section id="v02">
+  <h3><span class="num">02</span> Website tour <span class="dur">4:36</span></h3>
+  <p>Every page of the site: Home (hero before/after and &quot;how it works&quot;), Studio (PDF and single image tabs), Models (model cards, before/after slider, architecture details, demo terminal), Gallery (color reveal on sample panels), Pricing, API, Beta Access form, and the Sign in / Sign up window.</p>
+  <video controls preload="none" playsinline poster="thumbnails/02_Website_Tour.jpg" src="videos/02_Website_Tour.mp4"></video>
+</section>
+<h2 class="part">Part 3: Coloring real manga</h2>
+<section id="v03">
+  <h3><span class="num">03</span> Dandadan v15, full volume <span class="dur">3:17</span></h3>
+  <p>PDF upload, GANs model, 187 pages colored in 148 s. Ends with the colored PDF opened in the browser.</p>
+  <video controls preload="none" playsinline poster="thumbnails/03_Colorize_Dandadan_v15_PDF.jpg" src="videos/03_Colorize_Dandadan_v15_PDF.mp4"></video>
+</section>
+<section id="v04">
+  <h3><span class="num">04</span> Gachiakuta chapters 1 to 4 <span class="dur">3:16</span></h3>
+  <p>PDF upload, GANs model, 194 pages in 146 s.</p>
+  <video controls preload="none" playsinline poster="thumbnails/04_Colorize_Gachiakuta_001-004_PDF.jpg" src="videos/04_Colorize_Gachiakuta_001-004_PDF.mp4"></video>
+</section>
+<section id="v05">
+  <h3><span class="num">05</span> Demon Slayer: Another Story <span class="dur">3:30</span></h3>
+  <p>PDF upload, GANs model, 172 pages in 160 s. The largest input of the three (110 MB).</p>
+  <video controls preload="none" playsinline poster="thumbnails/05_Colorize_DemonSlayer_Another_Story_PDF.jpg" src="videos/05_Colorize_DemonSlayer_Another_Story_PDF.mp4"></video>
+</section>
+<section id="v06">
+  <h3><span class="num">06</span> Single page, GANs model <span class="dur">0:36</span></h3>
+  <p>The Single Image tab: one page as a PNG, colored in 1.6 s and shown inline.</p>
+  <video controls preload="none" playsinline poster="thumbnails/06_Colorize_Single_Image_GANs.jpg" src="videos/06_Colorize_Single_Image_GANs.mp4"></video>
+</section>
+<section id="v07">
+  <h3><span class="num">07</span> Single page, SEGMENT model <span class="dur">0:34</span></h3>
+  <p>The same flow with the SEGMENT option, which is a placeholder (a plain color tint), not a neural network.</p>
+  <video controls preload="none" playsinline poster="thumbnails/07_Colorize_Single_Image_SEGMENT.jpg" src="videos/07_Colorize_Single_Image_SEGMENT.mp4"></video>
+</section>
+<h2 class="part">Part 4: The results</h2>
+<section id="v08">
+  <h3><span class="num">08</span> Original vs colored: Dandadan v15 <span class="dur">0:37</span></h3>
+  <p>Original PDF on the left, colored output on the right, scrolled through the same pages.</p>
+  <video controls preload="none" playsinline poster="thumbnails/08_Original_vs_Colorized_Dandadan_v15.jpg" src="videos/08_Original_vs_Colorized_Dandadan_v15.mp4"></video>
+</section>
+<section id="v09">
+  <h3><span class="num">09</span> Original vs colored: Gachiakuta 1 to 4 <span class="dur">0:37</span></h3>
+  <p>Original on the left, colored output on the right.</p>
+  <video controls preload="none" playsinline poster="thumbnails/09_Original_vs_Colorized_Gachiakuta_001-004.jpg" src="videos/09_Original_vs_Colorized_Gachiakuta_001-004.mp4"></video>
+</section>
+<section id="v10">
+  <h3><span class="num">10</span> Original vs colored: Demon Slayer, Another Story <span class="dur">0:37</span></h3>
+  <p>Original on the left, colored output on the right.</p>
+  <video controls preload="none" playsinline poster="thumbnails/10_Original_vs_Colorized_DemonSlayer_Another_Story.jpg" src="videos/10_Original_vs_Colorized_DemonSlayer_Another_Story.mp4"></video>
+</section>
+<section id="v11">
+  <h3><span class="num">11</span> The output files <span class="dur">0:39</span></h3>
+  <p>A terminal listing of the original and colored PDFs and the recordings.</p>
+  <video controls preload="none" playsinline poster="thumbnails/11_Output_Files_Terminal.jpg" src="videos/11_Output_Files_Terminal.mp4"></video>
+</section>
+  <footer>The manga shown in videos 03 to 05 and 08 to 10 are commercial works shown only to demonstrate the software. All rights belong to their creators and publishers.</footer>
+</main>
+</body>
+</html>

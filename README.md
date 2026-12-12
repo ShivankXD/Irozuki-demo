@@ -24,14 +24,18 @@ The app's code is in the main repo: [ShivankXD/Irozuke](https://github.com/Shiva
 
 ## The demo videos
 
-Everything below is raw screen capture (1080p, no editing, no captions). Click a thumbnail to open the video. Total running time is about 20 minutes.
+Everything below is raw screen capture (1080p, no editing, no captions). Click a thumbnail to open that video in the player page. Total running time is about 20 minutes.
+
+> **[▶ Open the player page: all 11 videos, playable in the browser](https://shivankxd.github.io/Irozuki-demo/)**
+>
+> GitHub cannot play video files from inside a repo (it only offers a download), so the videos are served from this repo's GitHub Pages site. The `.mp4` files themselves are in [`videos/`](videos).
 
 ### Part 1: Setup
 
 <table>
 <tr>
-<td width="380"><a href="videos/01_Setup_and_Servers_Terminal.mp4"><img src="thumbnails/01_Setup_and_Servers_Terminal.jpg" width="360" alt="Video 01"></a></td>
-<td><b>01 · Setup and servers</b> (1:35)<br>Checking the project is in sync with GitHub, the folder layout, the Python environment, a CUDA check on the GPU, then starting the FastAPI backend (port 8000) and the frontend server (port 5500), and a health check.<br><a href="videos/01_Setup_and_Servers_Terminal.mp4">▶ Watch</a></td>
+<td width="380"><a href="https://shivankxd.github.io/Irozuki-demo/#v01"><img src="thumbnails/01_Setup_and_Servers_Terminal.jpg" width="360" alt="Video 01"></a></td>
+<td><b>01 · Setup and servers</b> (1:35)<br>Checking the project is in sync with GitHub, the folder layout, the Python environment, a CUDA check on the GPU, then starting the FastAPI backend (port 8000) and the frontend server (port 5500), and a health check.<br><a href="https://shivankxd.github.io/Irozuki-demo/#v01">▶ Watch</a></td>
 </tr>
 </table>
 
@@ -39,8 +43,8 @@ Everything below is raw screen capture (1080p, no editing, no captions). Click a
 
 <table>
 <tr>
-<td width="380"><a href="videos/02_Website_Tour.mp4"><img src="thumbnails/02_Website_Tour.jpg" width="360" alt="Video 02"></a></td>
-<td><b>02 · Website tour</b> (4:36)<br>Every page of the site: Home (hero before/after and "how it works"), Studio (PDF and single image tabs), Models (model cards, before/after slider, architecture details, demo terminal), Gallery (color reveal on sample panels), Pricing, API, Beta Access form, and the Sign in / Sign up window.<br><a href="videos/02_Website_Tour.mp4">▶ Watch</a></td>
+<td width="380"><a href="https://shivankxd.github.io/Irozuki-demo/#v02"><img src="thumbnails/02_Website_Tour.jpg" width="360" alt="Video 02"></a></td>
+<td><b>02 · Website tour</b> (4:36)<br>Every page of the site: Home (hero before/after and "how it works"), Studio (PDF and single image tabs), Models (model cards, before/after slider, architecture details, demo terminal), Gallery (color reveal on sample panels), Pricing, API, Beta Access form, and the Sign in / Sign up window.<br><a href="https://shivankxd.github.io/Irozuki-demo/#v02">▶ Watch</a></td>
 </tr>
 </table>
 
@@ -50,24 +54,24 @@ Each of these uploads a file in the Studio page. The backend log and a GPU monit
 
 <table>
 <tr>
-<td width="380"><a href="videos/03_Colorize_Dandadan_v15_PDF.mp4"><img src="thumbnails/03_Colorize_Dandadan_v15_PDF.jpg" width="360" alt="Video 03"></a></td>
-<td><b>03 · Dandadan v15, full volume</b> (3:17)<br>PDF upload, GANs model, 187 pages colored in 148 s. Ends with the colored PDF opened in the browser.<br><a href="videos/03_Colorize_Dandadan_v15_PDF.mp4">▶ Watch</a></td>
+<td width="380"><a href="https://shivankxd.github.io/Irozuki-demo/#v03"><img src="thumbnails/03_Colorize_Dandadan_v15_PDF.jpg" width="360" alt="Video 03"></a></td>
+<td><b>03 · Dandadan v15, full volume</b> (3:17)<br>PDF upload, GANs model, 187 pages colored in 148 s. Ends with the colored PDF opened in the browser.<br><a href="https://shivankxd.github.io/Irozuki-demo/#v03">▶ Watch</a></td>
 </tr>
 <tr>
-<td width="380"><a href="videos/04_Colorize_Gachiakuta_001-004_PDF.mp4"><img src="thumbnails/04_Colorize_Gachiakuta_001-004_PDF.jpg" width="360" alt="Video 04"></a></td>
-<td><b>04 · Gachiakuta chapters 1 to 4</b> (3:16)<br>PDF upload, GANs model, 194 pages in 146 s.<br><a href="videos/04_Colorize_Gachiakuta_001-004_PDF.mp4">▶ Watch</a></td>
+<td width="380"><a href="https://shivankxd.github.io/Irozuki-demo/#v04"><img src="thumbnails/04_Colorize_Gachiakuta_001-004_PDF.jpg" width="360" alt="Video 04"></a></td>
+<td><b>04 · Gachiakuta chapters 1 to 4</b> (3:16)<br>PDF upload, GANs model, 194 pages in 146 s.<br><a href="https://shivankxd.github.io/Irozuki-demo/#v04">▶ Watch</a></td>
 </tr>
 <tr>
-<td width="380"><a href="videos/05_Colorize_DemonSlayer_Another_Story_PDF.mp4"><img src="thumbnails/05_Colorize_DemonSlayer_Another_Story_PDF.jpg" width="360" alt="Video 05"></a></td>
-<td><b>05 · Demon Slayer: Another Story</b> (3:30)<br>PDF upload, GANs model, 172 pages in 160 s. The largest input of the three (110 MB).<br><a href="videos/05_Colorize_DemonSlayer_Another_Story_PDF.mp4">▶ Watch</a></td>
+<td width="380"><a href="https://shivankxd.github.io/Irozuki-demo/#v05"><img src="thumbnails/05_Colorize_DemonSlayer_Another_Story_PDF.jpg" width="360" alt="Video 05"></a></td>
+<td><b>05 · Demon Slayer: Another Story</b> (3:30)<br>PDF upload, GANs model, 172 pages in 160 s. The largest input of the three (110 MB).<br><a href="https://shivankxd.github.io/Irozuki-demo/#v05">▶ Watch</a></td>
 </tr>
 <tr>
-<td width="380"><a href="videos/06_Colorize_Single_Image_GANs.mp4"><img src="thumbnails/06_Colorize_Single_Image_GANs.jpg" width="360" alt="Video 06"></a></td>
-<td><b>06 · Single page, GANs model</b> (0:36)<br>The Single Image tab: one page as a PNG, colored in 1.6 s and shown inline.<br><a href="videos/06_Colorize_Single_Image_GANs.mp4">▶ Watch</a></td>
+<td width="380"><a href="https://shivankxd.github.io/Irozuki-demo/#v06"><img src="thumbnails/06_Colorize_Single_Image_GANs.jpg" width="360" alt="Video 06"></a></td>
+<td><b>06 · Single page, GANs model</b> (0:36)<br>The Single Image tab: one page as a PNG, colored in 1.6 s and shown inline.<br><a href="https://shivankxd.github.io/Irozuki-demo/#v06">▶ Watch</a></td>
 </tr>
 <tr>
-<td width="380"><a href="videos/07_Colorize_Single_Image_SEGMENT.mp4"><img src="thumbnails/07_Colorize_Single_Image_SEGMENT.jpg" width="360" alt="Video 07"></a></td>
-<td><b>07 · Single page, SEGMENT model</b> (0:34)<br>The same flow with the SEGMENT option, which is a placeholder (a plain color tint), not a neural network. See <a href="#the-three-models-on-the-site">the three models</a>.<br><a href="videos/07_Colorize_Single_Image_SEGMENT.mp4">▶ Watch</a></td>
+<td width="380"><a href="https://shivankxd.github.io/Irozuki-demo/#v07"><img src="thumbnails/07_Colorize_Single_Image_SEGMENT.jpg" width="360" alt="Video 07"></a></td>
+<td><b>07 · Single page, SEGMENT model</b> (0:34)<br>The same flow with the SEGMENT option, which is a placeholder (a plain color tint), not a neural network. See <a href="#the-three-models-on-the-site">the three models</a>.<br><a href="https://shivankxd.github.io/Irozuki-demo/#v07">▶ Watch</a></td>
 </tr>
 </table>
 
@@ -77,20 +81,20 @@ The original PDF on the left and the colored output on the right, scrolled throu
 
 <table>
 <tr>
-<td width="380"><a href="videos/08_Original_vs_Colorized_Dandadan_v15.mp4"><img src="thumbnails/08_Original_vs_Colorized_Dandadan_v15.jpg" width="360" alt="Video 08"></a></td>
-<td><b>08 · Original vs colored: Dandadan v15</b> (0:37)<br><a href="videos/08_Original_vs_Colorized_Dandadan_v15.mp4">▶ Watch</a></td>
+<td width="380"><a href="https://shivankxd.github.io/Irozuki-demo/#v08"><img src="thumbnails/08_Original_vs_Colorized_Dandadan_v15.jpg" width="360" alt="Video 08"></a></td>
+<td><b>08 · Original vs colored: Dandadan v15</b> (0:37)<br><a href="https://shivankxd.github.io/Irozuki-demo/#v08">▶ Watch</a></td>
 </tr>
 <tr>
-<td width="380"><a href="videos/09_Original_vs_Colorized_Gachiakuta_001-004.mp4"><img src="thumbnails/09_Original_vs_Colorized_Gachiakuta_001-004.jpg" width="360" alt="Video 09"></a></td>
-<td><b>09 · Original vs colored: Gachiakuta 1 to 4</b> (0:37)<br><a href="videos/09_Original_vs_Colorized_Gachiakuta_001-004.mp4">▶ Watch</a></td>
+<td width="380"><a href="https://shivankxd.github.io/Irozuki-demo/#v09"><img src="thumbnails/09_Original_vs_Colorized_Gachiakuta_001-004.jpg" width="360" alt="Video 09"></a></td>
+<td><b>09 · Original vs colored: Gachiakuta 1 to 4</b> (0:37)<br><a href="https://shivankxd.github.io/Irozuki-demo/#v09">▶ Watch</a></td>
 </tr>
 <tr>
-<td width="380"><a href="videos/10_Original_vs_Colorized_DemonSlayer_Another_Story.mp4"><img src="thumbnails/10_Original_vs_Colorized_DemonSlayer_Another_Story.jpg" width="360" alt="Video 10"></a></td>
-<td><b>10 · Original vs colored: Demon Slayer, Another Story</b> (0:37)<br><a href="videos/10_Original_vs_Colorized_DemonSlayer_Another_Story.mp4">▶ Watch</a></td>
+<td width="380"><a href="https://shivankxd.github.io/Irozuki-demo/#v10"><img src="thumbnails/10_Original_vs_Colorized_DemonSlayer_Another_Story.jpg" width="360" alt="Video 10"></a></td>
+<td><b>10 · Original vs colored: Demon Slayer, Another Story</b> (0:37)<br><a href="https://shivankxd.github.io/Irozuki-demo/#v10">▶ Watch</a></td>
 </tr>
 <tr>
-<td width="380"><a href="videos/11_Output_Files_Terminal.mp4"><img src="thumbnails/11_Output_Files_Terminal.jpg" width="360" alt="Video 11"></a></td>
-<td><b>11 · The output files</b> (0:39)<br>A terminal listing of the original and colored PDFs and the recordings.<br><a href="videos/11_Output_Files_Terminal.mp4">▶ Watch</a></td>
+<td width="380"><a href="https://shivankxd.github.io/Irozuki-demo/#v11"><img src="thumbnails/11_Output_Files_Terminal.jpg" width="360" alt="Video 11"></a></td>
+<td><b>11 · The output files</b> (0:39)<br>A terminal listing of the original and colored PDFs and the recordings.<br><a href="https://shivankxd.github.io/Irozuki-demo/#v11">▶ Watch</a></td>
 </tr>
 </table>
 
@@ -227,7 +231,8 @@ Open <http://localhost:5500/5_9_connected.html>, go to Studio, and upload a PDF.
 
 | Path | Contents |
 | --- | --- |
-| [`videos/`](videos) | The 11 recordings, numbered 01 to 11 in watching order |
+| [`videos/`](videos) | The 11 recordings, numbered 01 to 11 in watching order (play them on the [player page](https://shivankxd.github.io/Irozuki-demo/)) |
+| [`index.html`](index.html) | The player page itself (served by GitHub Pages) |
 | [`thumbnails/`](thumbnails) | One still frame per video, used above |
 | [`recording_scripts/`](recording_scripts) | The scripts that placed the windows, drove the browser and terminals, and recorded the screen |
 
